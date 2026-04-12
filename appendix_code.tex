@@ -1,0 +1,78 @@
+%====================================================
+\appendix
+\chapter{Python Source Code}
+\label{app:code}
+%====================================================
+
+The complete Python source code for all figures generated in this
+dissertation is provided as a standalone interactive HTML document
+rather than reproduced in print, owing to the volume of the codebase
+(24 scripts, approximately 6{,}600 lines of code).
+
+The HTML appendix is fully self-contained and requires no internet
+connection.
+It includes syntax-highlighted, line-numbered code for every figure
+in Chapters~1, 4, and~5, organised by chapter with a navigable
+table of contents.
+Each script can be copied to the clipboard directly from the viewer.
+
+\medskip
+
+\noindent\textbf{File:} \texttt{appendix\_code.html}\\
+\noindent\textbf{Location:} Submitted alongside this report as a companion file.
+
+\medskip
+\noindent The appendix is also accessible via the hyperlink below
+(when viewing this PDF digitally):
+
+\medskip
+\begin{center}
+\href{appendix_code.html}{\large\texttt{appendix\_code.html}}
+\end{center}
+\medskip
+
+\noindent Table~\ref{tab:script_index} lists every script with its
+figure reference and a brief description, providing a navigable index
+for readers using the printed report.
+
+\begin{longtable}{lllp{7cm}}
+\caption{Index of all Python scripts included in the HTML appendix.}
+\label{tab:script_index}\\
+\toprule
+\textbf{Script} & \textbf{Fig.} & \textbf{Ch.} & \textbf{Description} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Script} & \textbf{Fig.} & \textbf{Ch.} & \textbf{Description} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{fig2\_coincident\_demand.py}         & 2    & 1 & Coincident EV demand overlay with GB system demand \\
+\texttt{fig4\_uncontrolled\_baseline.py}     & 4    & 4 & DS1 uncontrolled baseline Mon--Thu load profile \\
+\texttt{fig5\_daytype\_comparison.py}        & 5    & 4 & Day-type stratification: Mon--Thu, Fri, Sat, Sun \\
+\texttt{fig6\_7\_seasonal.py}               & 6--7 & 4 & Summer vs winter seasonal demand comparison \\
+\texttt{fig\_seasonal\_temperature.py}       & ---  & 4 & Monthly temperature vs demand OLS regression \\
+\texttt{fig8\_plugin\_time\_histogram.py}    & 8    & 4 & Session plug-in time distribution \\
+\texttt{fig9\_last\_trip\_endtime.py}        & 9    & 4 & Last trip end time from Table~07 GPS records \\
+\texttt{fig10\_energy\_distribution.py}      & 10   & 4 & Per-session energy distribution \\
+\texttt{fig11\_flexibility\_window.py}       & 11   & 4 & Session flexibility window distribution \\
+\texttt{fig12\_daily\_kwh\_by\_dow.py}       & 12   & 4 & Daily fleet energy by day of week \\
+\texttt{fig13\_temp\_vs\_peak\_scatter.py}   & 13   & 4 & Daily temperature vs evening peak demand scatter \\
+\texttt{fig14\_monthly\_temp\_vs\_demand.py} & 14   & 4 & Monthly temperature vs mean demand \\
+\texttt{fig15\_temp\_vs\_efficiency.py}      & 15   & 4 & Temperature vs session energy efficiency \\
+\texttt{fig16\_coincidence\_factor.py}       & 16   & 4 & Coincidence factor profile \\
+\texttt{fig17\_load\_duration\_curve.py}     & 17   & 4 & Uncontrolled baseline load duration curve \\
+\texttt{fig18\_peak\_demand\_distribution.py}& 18   & 4 & Daily peak demand distribution across trial \\
+\texttt{fig19\_tou\_deferral.py}             & 19   & 5 & Time-of-use deferral strategy simulation \\
+\texttt{fig20\_departure\_distribution.py}   & 20   & 5 & Fleet departure time distribution from Table~07 \\
+\texttt{fig21\_op\_latest\_start.py}         & 21   & 5 & Latest-start strategy simulation \\
+\texttt{fig22\_valley\_filling.py}           & 22   & 5 & Valley-filling strategy simulation \\
+\texttt{fig23\_cost\_optimised.py}           & 23   & 5 & Cost-optimised overnight deferral simulation \\
+\texttt{fig24ab\_tariff\_demand\_overlay.py} & 24   & 5 & Tariff structure overlays on demand profiles \\
+\texttt{fig25\_load\_duration\_curve.py}     & 25   & 5 & Five-strategy load duration curve comparison \\
+\texttt{fig26\_ws2\_validation.py}           & 26   & 5 & DS2 Royal Mail cross-validation figure \\
+\end{longtable}
